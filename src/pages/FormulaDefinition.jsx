@@ -1,10 +1,8 @@
 // src/pages/FormulaDefinition.jsx
-import React, { useState } from "react";
-import { Container, Card, Button, Alert, Row, Col } from "react-bootstrap";
-import { useFormula } from "../hooks/useFormula";
+import React, { useState, useEffect } from "react";
 import { useMessage } from "../hooks/useMessage";
-import FormulaHeader from "../components/FormulaHeader";
-import FormulaDetailForm from "../components/FormulaDetailForm";
+import FormulaHeader from "../components/forms/FormulaHeader";
+import FormulaDetailForm from "../components/forms/FormulaDetailForm";
 import FormulaDetailTable from "../components/FormulaDetailTable";
 
 const FormulaDefinition = () => {
